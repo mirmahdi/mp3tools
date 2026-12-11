@@ -172,3 +172,13 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# --- Added for Dropbox / secrets / dependencies ---
+desktop.ini
+.dropbox*
+*conflicted copy*
+Thumbs.db
+.DS_Store
+node_modules/
+.venv/
+*.pem
